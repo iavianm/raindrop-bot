@@ -1,8 +1,10 @@
 # Raindrop Telegram Bot
 
+[![CI](https://github.com/iavianm/raindrop_go_bot/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/iavianm/raindrop_go_bot/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A Telegram bot that saves links to [Raindrop.io](https://raindrop.io). Send it any URL and it lands in your Unsorted collection.
 
-Built as a learning project after Mozilla shut down Pocket.
+Built after Mozilla shut down Pocket.
 
 ## Features
 
