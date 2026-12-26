@@ -71,9 +71,7 @@ func (c *Client) Authorize(code string) (*Tokens, error) {
 		return nil, fmt.Errorf("raindrop: marshal request: %w", err)
 	}
 
-	tokens, _ := c.requestTokens(body)
-
-	return tokens, nil
+	return c.requestTokens(body)
 }
 
 func (c *Client) AddBookmark(accessToken, link string) error {
@@ -116,9 +114,7 @@ func (c *Client) Refresh(refreshToken string) (*Tokens, error) {
 		return nil, fmt.Errorf("raindrop: marshal request: %w", err)
 	}
 
-	tokens, _ := c.requestTokens(body)
-
-	return tokens, nil
+	return c.requestTokens(body)
 }
 
 func (c *Client) requestTokens(payload []byte) (*Tokens, error) {

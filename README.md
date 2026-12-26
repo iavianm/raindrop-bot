@@ -61,6 +61,7 @@ RAINDROP_TEST_TOKEN=your_test_token
 ```bash
 make run      # build + run
 make build    # build only, binary lands in ./.bin/bot
+make test     # run tests, no network or tokens needed
 ```
 
 The bot starts a long-polling loop for Telegram and an HTTP server on `:8080` for the OAuth callback. Both run in the same process.
