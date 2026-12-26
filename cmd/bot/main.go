@@ -4,11 +4,11 @@ import (
 	"log"
 
 	tgbotapi "github.com/go-telegram-bot-api/telegram-bot-api/v5"
-	"github.com/iavianm/raindrop_go_bot/pkg/config"
-	"github.com/iavianm/raindrop_go_bot/pkg/raindrop"
-	"github.com/iavianm/raindrop_go_bot/pkg/server"
-	"github.com/iavianm/raindrop_go_bot/pkg/storage"
-	"github.com/iavianm/raindrop_go_bot/pkg/telegram"
+	"github.com/iavianm/raindrop-bot/pkg/config"
+	"github.com/iavianm/raindrop-bot/pkg/raindrop"
+	"github.com/iavianm/raindrop-bot/pkg/server"
+	"github.com/iavianm/raindrop-bot/pkg/storage"
+	"github.com/iavianm/raindrop-bot/pkg/telegram"
 	_ "github.com/joho/godotenv/autoload"
 )
 

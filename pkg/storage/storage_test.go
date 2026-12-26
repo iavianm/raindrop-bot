@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/iavianm/raindrop_go_bot/pkg/raindrop"
+	"github.com/iavianm/raindrop-bot/pkg/raindrop"
 )
 
 func openStorage(t *testing.T, path string) *Storage {

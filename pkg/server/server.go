@@ -4,8 +4,8 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/iavianm/raindrop_go_bot/pkg/raindrop"
-	"github.com/iavianm/raindrop_go_bot/pkg/storage"
+	"github.com/iavianm/raindrop-bot/pkg/raindrop"
+	"github.com/iavianm/raindrop-bot/pkg/storage"
 )
 
 type Server struct {

@@ -1,4 +1,4 @@
-module github.com/iavianm/raindrop_go_bot
+module github.com/iavianm/raindrop-bot
 
 go 1.26.4
 

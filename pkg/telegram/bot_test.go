@@ -10,9 +10,9 @@ import (
 	"testing"
 
 	tgbotapi "github.com/go-telegram-bot-api/telegram-bot-api/v5"
-	"github.com/iavianm/raindrop_go_bot/pkg/config"
-	"github.com/iavianm/raindrop_go_bot/pkg/raindrop"
-	"github.com/iavianm/raindrop_go_bot/pkg/storage"
+	"github.com/iavianm/raindrop-bot/pkg/config"
+	"github.com/iavianm/raindrop-bot/pkg/raindrop"
+	"github.com/iavianm/raindrop-bot/pkg/storage"
 )
 
 const chatID = int64(42)

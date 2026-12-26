@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/iavianm/raindrop_go_bot/pkg/raindrop"
+	"github.com/iavianm/raindrop-bot/pkg/raindrop"
 	"go.etcd.io/bbolt"
 )
 
